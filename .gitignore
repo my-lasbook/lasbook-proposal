@@ -1,0 +1,5 @@
+*.pptx
+*.pdf
+*.zip
+__pycache__/
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "filename": "LASBOOK.pptx",
+      "assetName": "LASBOOK.pptx",
+      "sizeBytes": 205287658,
+      "sha256": "095348a73f3898bb4af41de563583415d301b91508513c601fd96d891ecfc37e",
+      "downloadUrl": "https://github.com/my-lasbook/lasbook-proposal/releases/download/materials-20261213/LASBOOK.pptx"
+    },
+    {
+      "filename": "회사소개서.pptx",
+      "assetName": "company-profile.pptx",
+      "sizeBytes": 14401695,
+      "sha256": "838b044a0b29b4a8a0ec27bed24de79d18e1c521c6c8bc466a652284e377496a",
+      "downloadUrl": "https://github.com/my-lasbook/lasbook-proposal/releases/download/materials-20261213/company-profile.pptx"
+    }
+  ]
+}
